@@ -1,0 +1,20 @@
+* {
+    font-family: "Inter", sans-serif;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.button {
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    background-color: #FFFFFF;
+}
+
+.is-active {
+    background-color: #523EE8;
+    color: #FFFFFF; 
+}
